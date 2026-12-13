@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html,body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Agnes Taladua's 60th Birthday</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* layout: a closed envelope to tap, which opens into one centred invitation card with a live countdown */
+:root{color-scheme:dark;--ground:#0a0a09;--card:#15130f;--ink:#f4e9c8;--soft:#b9a878;--gold:#d4af37;--line:#8c7028;--glow:#2b2310;
+--env-back:#8a6d1f;--env-side:#b8932c;--env-flap:#d9b84a;--env-front:#c4a02f;
+--script:"Great Vibes",cursive;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+body{background:radial-gradient(circle at 50% 0,var(--glow),var(--ground) 70%) var(--ground);color:var(--ink);font:300 16px/1.6 var(--sans);min-height:100%}
+main{box-sizing:border-box;max-width:560px;margin:0 auto;padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+p{margin:0}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+
+/* envelope stage */
+.stage{text-align:center;padding-block:40px 24px;transition:opacity .5s,transform .5s}
+.stage.gone{opacity:0;transform:scale(.94)}
+.stage h1{font:400 clamp(44px,13vw,64px)/1.15 var(--script);margin:6px 0 4px;color:var(--ink)}
+.stage .hint{margin-top:26px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.env{position:relative;display:block;width:min(100%,340px);aspect-ratio:3/2;margin:28px auto 0;padding:0;border:0;background:none;cursor:pointer;perspective:900px;filter:drop-shadow(0 14px 22px rgba(212,175,55,.28));-webkit-tap-highlight-color:transparent}
+.env:focus-visible{outline:2px solid var(--gold);outline-offset:8px}
+.env>*{position:absolute;display:block}
+.env .back{inset:0;background:var(--env-back);border-radius:4px}
+.env .sheet{left:8%;right:8%;top:8%;bottom:8%;background:var(--card);border-radius:2px}
+.env .l{inset:0;background:var(--env-side);clip-path:polygon(0 0,52% 56%,0 100%);border-radius:4px 0 0 4px}
+.env .r{inset:0;background:var(--env-side);clip-path:polygon(100% 0,48% 56%,100% 100%);border-radius:0 4px 4px 0}
+.env .b{inset:0;background:var(--env-front);clip-path:polygon(0 100%,50% 44%,100% 100%);border-radius:0 0 4px 4px}
+.env .flap{left:0;right:0;top:0;height:62%;background:var(--env-flap);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .8s cubic-bezier(.5,0,.2,1);z-index:3}
+.env .seal{left:50%;top:62%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--gold);color:#111;font:400 30px/54px var(--script);text-align:center;z-index:4;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:opacity .3s}
+.env:hover .seal{transform:scale(1.06)}
+.env.open .flap{transform:rotateX(180deg);z-index:0;transition:transform .8s cubic-bezier(.5,0,.2,1),z-index 0s .4s}
+.env.open .seal{opacity:0}
+
+/* invitation card */
+article{background:var(--card);padding:10px;text-align:center;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.frame{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-5px;padding:44px 20px}
+.sixty{font:400 clamp(96px,30vw,150px)/1 var(--serif);color:var(--gold);margin:18px 0 0;font-variant-numeric:lining-nums}
+article h1{font:400 clamp(44px,13vw,64px)/1.15 var(--script);margin:6px 0 4px;text-wrap:balance}
+.lead{font:italic 500 21px/1.45 var(--serif);max-width:30ch;margin:14px auto 0}
+.rule{width:64px;height:1px;background:var(--line);margin:30px auto}
+h2{font:500 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.big{font:500 25px/1.35 var(--serif);font-variant-numeric:lining-nums}
+section+section{margin-top:26px}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
+.btn{display:inline-block;padding:10px 20px;border:1px solid var(--gold);background:none;color:var(--ink);font:400 14px var(--sans);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+address{font-style:normal;max-width:32ch;margin:4px auto 0;color:var(--soft)}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:340px;margin:14px auto 0}
+.count div{border:1px solid var(--line);padding:10px 2px 8px}
+.count b{display:block;font:500 30px/1.1 var(--serif);color:var(--gold);font-variant-numeric:tabular-nums lining-nums}
+.count span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.today{font:400 34px/1.2 var(--script);color:var(--gold);margin-top:14px}
+.rsvp{max-width:340px;margin:16px auto 0;text-align:left;display:grid;gap:6px}
+.rsvp label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:8px}
+.rsvp input,.rsvp select{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);background:var(--ground);color:var(--ink);font:400 16px var(--sans);border-radius:0}
+.rsvp input:focus-visible,.rsvp select:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.rsvp .btn{margin-top:14px;justify-self:center}
+.err{color:#ff9fb4;font-size:14px}
+.small{font-size:14px;color:var(--soft);margin-top:4px}
+.note{max-width:38ch;margin:8px auto 0;font-size:15px;color:var(--soft)}
+blockquote{margin:14px auto 0;max-width:34ch;padding:12px 14px;border:1px dashed var(--line);background:var(--glow);text-align:left;font-size:15px;color:var(--ink)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+@media (prefers-reduced-motion:reduce){article{animation:none}.env .flap,.stage{transition:none}}
+</style>
+<main>
+<div class="stage" id="stage">
+<p class="eyebrow">You are invited</p>
+<h1>Agnes's 60th</h1>
+<button class="env" id="env" type="button" aria-label="Open the invitation">
+<span class="back"></span><span class="sheet"></span><span class="l"></span><span class="r"></span><span class="b"></span><span class="flap"></span><span class="seal">A</span>
+</button>
+<p class="hint">Tap the envelope to open</p>
+</div>
+
+<article id="card" hidden><div class="frame">
+<p class="eyebrow">You are cordially invited to celebrate</p>
+<p class="sixty">60</p>
+<p class="eyebrow">Years of</p>
+<h1>Agnes Taladua</h1>
+<p class="lead">Join us for an evening of gratitude, laughter and cherished memories as we honor a life beautifully lived.</p>
+<div class="rule"></div>
+<section><h2>When</h2><p class="big">Sunday, January 3, 2027</p><p>Time to be announced</p>
+<div class="count" id="count" aria-live="off"><div><b id="d">0</b><span>Days</span></div><div><b id="h">0</b><span>Hours</span></div><div><b id="m">0</b><span>Mins</span></div><div><b id="s">0</b><span>Secs</span></div></div>
+<p class="today" id="today" hidden>Today is the day!</p></section>
+<section><h2>Where</h2><p class="big">The Barn</p>
+<address id="addr">Dizon Compound, back of MyGas Station (beside Barangay Hall), Matina Aplaya, Talomo, Davao City, 8000 Davao del Sur</address>
+<div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Barn+Dizon+Compound+Matina+Aplaya+Davao+City" target="_blank" rel="noopener">Open in Google Maps</a><button class="btn" id="copy" type="button">Copy address</button></div></section>
+<div class="rule"></div>
+<section><h2>Attire</h2><p class="big">Wear your nicest dress or attire</p></section>
+<section id="rsvp"><h2>RSVP</h2><p class="big">Can I bring someone with me?</p><p class="note">As we celebrate this special day, we hope to make it meaningful and memorable for everyone. We kindly ask that you honor the invitation extended to you and refrain from bringing additional guests unless they have been included in your RSVP. Thank you for your understanding and for helping us make this day truly special.</p>
+<p style="margin-top:22px">Kindly confirm your attendance with</p><p class="big">Thimble Maribel Lagaran - Rebucas</p>
+<form id="rsvpForm" class="rsvp" novalidate>
+<label for="gname">Your name</label><input id="gname" type="text" autocomplete="name" maxlength="60" placeholder="Full name">
+<label for="gcount">Number of guests, including you</label><select id="gcount"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<p class="err" id="gerr" hidden>Please type your name first.</p>
+<button class="btn" type="submit">I'll be there</button>
+</form>
+<div id="rsvpOut" hidden><p class="big">Almost done, <span id="outName"></span>!</p><p class="small">Copy this message and send it to Thimble Maribel Lagaran - Rebucas to confirm your seat.</p><blockquote id="msg"></blockquote><div class="btns"><button class="btn" id="copyMsg" type="button">Copy message</button><button class="btn" id="editRsvp" type="button">Change</button></div></div>
+</section>
+<div class="rule"></div>
+<p class="lead">Your presence is the greatest gift. We look forward to celebrating with you.</p>
+</div></article>
+</main>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script>
+(function(){
+var env=document.getElementById('env'),stage=document.getElementById('stage'),card=document.getElementById('card');
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var opened=false;
+function open(){
+  if(opened)return;opened=true;env.classList.add('open');
+  setTimeout(function(){stage.classList.add('gone')},reduce?0:850);
+  setTimeout(function(){stage.hidden=true;card.hidden=false;window.scrollTo(0,0);if(!reduce)burst()},reduce?50:1350);
+}
+env.addEventListener('click',open);
+
+/* countdown to Jan 3 2027, Philippine time */
+var target=new Date('2027-01-03T00:00:00+08:00').getTime();
+var end=target+24*3600*1000;
+function pad(n){return n<10?'0'+n:''+n}
+function tick(){
+  var now=Date.now(),diff=target-now;
+  if(diff<=0){
+    document.getElementById('count').hidden=true;
+    var t=document.getElementById('today');t.hidden=false;
+    t.textContent=now<end?'Today is the day!':'Thank you for celebrating with us';
+    return;
+  }
+  var s=Math.floor(diff/1000);
+  document.getElementById('d').textContent=Math.floor(s/86400);
+  document.getElementById('h').textContent=pad(Math.floor(s%86400/3600));
+  document.getElementById('m').textContent=pad(Math.floor(s%3600/60));
+  document.getElementById('s').textContent=pad(s%60);
+}
+tick();setInterval(tick,1000);
+
+/* copy address */
+var copy=document.getElementById('copy');
+copy.addEventListener('click',function(){
+  var el=document.getElementById('addr');
+  function done(){copy.textContent='Copied';setTimeout(function(){copy.textContent='Copy address'},1800)}
+  function fallback(){var r=document.createRange();r.selectNodeContents(el);var sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);copy.textContent='Address selected';setTimeout(function(){copy.textContent='Copy address'},1800)}
+  try{navigator.clipboard.writeText(el.textContent.trim()).then(done,fallback)}catch(e){fallback()}
+});
+
+/* RSVP message for guests */
+var form=document.getElementById('rsvpForm'),out=document.getElementById('rsvpOut'),gerr=document.getElementById('gerr');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=document.getElementById('gname').value.trim(),n=parseInt(document.getElementById('gcount').value,10)||1;
+  if(!name){gerr.hidden=false;document.getElementById('gname').focus();return}
+  gerr.hidden=true;
+  var text='Hi Thimble! This is '+name+'. I will be attending Agnes Taladua\'s 60th birthday on Sunday, January 3, 2027 at The Barn, Matina Aplaya, Davao City.'+(n>1?' We will be '+n+' guests in total.':'');
+  document.getElementById('outName').textContent=name;
+  document.getElementById('msg').textContent=text;
+  form.hidden=true;out.hidden=false;
+});
+document.getElementById('editRsvp').addEventListener('click',function(){out.hidden=true;form.hidden=false;document.getElementById('gname').focus()});
+var cm=document.getElementById('copyMsg');
+cm.addEventListener('click',function(){
+  var el=document.getElementById('msg');
+  function reset(){setTimeout(function(){cm.textContent='Copy message'},1800)}
+  function fb(){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);cm.textContent='Message selected';reset()}
+  try{navigator.clipboard.writeText(el.textContent).then(function(){cm.textContent='Copied';reset()},fb)}catch(err){fb()}
+});
+
+/* petal burst */
+function burst(){
+  var c=document.getElementById('fx'),x=c.getContext('2d');
+  var w=c.width=window.innerWidth,h=c.height=window.innerHeight;
+  var cols=['#d4af37','#f1d77a','#b8932c','#fff3c4','#8c7028'],ps=[];
+  for(var i=0;i<110;i++){ps.push({x:w/2+(Math.random()-.5)*80,y:h*.35,vx:(Math.random()-.5)*11,vy:-Math.random()*11-3,r:Math.random()*5+4,a:Math.random()*6,va:(Math.random()-.5)*.3,c:cols[i%cols.length]})}
+  var start=performance.now();
+  (function frame(t){
+    var el=t-start;x.clearRect(0,0,w,h);
+    ps.forEach(function(p){p.vy+=.22;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;
+      x.save();x.translate(p.x,p.y);x.rotate(p.a);x.globalAlpha=Math.max(0,1-el/3200);x.fillStyle=p.c;
+      x.beginPath();x.ellipse(0,0,p.r,p.r*.55,0,0,6.283);x.fill();x.restore()});
+    if(el<3200)requestAnimationFrame(frame);else x.clearRect(0,0,w,h);
+  })(start);
+}
+})();
+</script>
+
+</html>
